@@ -4,19 +4,21 @@
   <img src="profile/assets/werk-labs.svg" alt="Werk Labs logo" width="64" height="64">
 </picture>
 
-# Werk Labs `.github`
+# Werk Labs marks
 
-The [organisation profile](profile/README.md) shows the family marks in both GitHub themes. Choose the SVG for the background where it will appear. Use the light version on a light page and the dark version on a dark page.
+The [organisation profile](profile/README.md) shows all eight marks. Choose **Light** for a light background and **Dark** for a dark one.
 
-| Mark | Light background | Dark background | Original PNG |
-| --- | --- | --- | --- |
-| Werk Labs | [Light SVG](profile/assets/werk-labs.svg) | [Dark SVG](profile/assets/werk-labs-dark.svg) | [PNG](profile/assets/werk-labs.png) |
-| Werk | [Light SVG](profile/assets/werk.svg) | [Dark SVG](profile/assets/werk-dark.svg) | [PNG](profile/assets/werk.png) |
-| Fahrwerk | [Light SVG](profile/assets/fahrwerk.svg) | [Dark SVG](profile/assets/fahrwerk-dark.svg) | [PNG](profile/assets/fahrwerk.png) |
-| Triebwerk | [Light SVG](profile/assets/triebwerk.svg) | [Dark SVG](profile/assets/triebwerk-dark.svg) | [PNG](profile/assets/triebwerk.png) |
-| Rufwerk | [Light SVG](profile/assets/rufwerk-light.svg) | [Dark SVG](profile/assets/rufwerk-dark.svg) | |
-| Feinwerk | [Light SVG](profile/assets/feinwerk-light.svg) | [Dark SVG](profile/assets/feinwerk-dark.svg) | |
-| Rennwerk | [Light SVG](profile/assets/rennwerk-light.svg) | [Dark SVG](profile/assets/rennwerk-dark.svg) | |
-| Groundwerk | [Light SVG](profile/assets/groundwerk-light.svg) | [Dark SVG](profile/assets/groundwerk-dark.svg) | |
+| Mark | SVG files |
+| --- | --- |
+| Werk Labs | [Light](profile/assets/werk-labs.svg) · [Dark](profile/assets/werk-labs-dark.svg) |
+| Werk | [Light](profile/assets/werk.svg) · [Dark](profile/assets/werk-dark.svg) |
+| Fahrwerk | [Light](profile/assets/fahrwerk.svg) · [Dark](profile/assets/fahrwerk-dark.svg) |
+| Triebwerk | [Light](profile/assets/triebwerk.svg) · [Dark](profile/assets/triebwerk-dark.svg) |
+| Rufwerk | [Light](profile/assets/rufwerk-light.svg) · [Dark](profile/assets/rufwerk-dark.svg) |
+| Feinwerk | [Light](profile/assets/feinwerk-light.svg) · [Dark](profile/assets/feinwerk-dark.svg) |
+| Rennwerk | [Light](profile/assets/rennwerk-light.svg) · [Dark](profile/assets/rennwerk-dark.svg) |
+| Groundwerk | [Light](profile/assets/groundwerk-light.svg) · [Dark](profile/assets/groundwerk-dark.svg) |
+
+Original PNGs for [Werk Labs](profile/assets/werk-labs.png), [Werk](profile/assets/werk.png), [Fahrwerk](profile/assets/fahrwerk.png) and [Triebwerk](profile/assets/triebwerk.png) remain available.
 
 Keep the colours and spacing in the supplied files. The original filenames remain available so existing links still work.
