@@ -1,26 +1,36 @@
-<p>
-  <img src="./assets/werk-labs.svg" alt="Werk Labs logo" width="64" height="64" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/werk-labs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/werk-labs.svg">
+  <img src="./assets/werk-labs.svg" alt="Werk Labs logo" width="64" height="64">
+</picture>
 
 # Werk Labs
 
-Structured tools for building software with AI coding agents. Three layers, one clear job per layer, zero overlap.
+Structured tools for building software with AI coding agents.
 
 ## The stack
 
 <table>
   <tr>
     <td width="64" align="center">
-      <img src="./assets/werk.svg" alt="Werk logo" width="40" height="40" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/werk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/werk.svg">
+        <img src="./assets/werk.svg" alt="Werk logo" width="40" height="40">
+      </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/werk-labs/werk">Werk</a></strong> (bottom layer · v1.0.0)<br />
+      <strong><a href="https://github.com/werk-labs/werk">Werk</a></strong> (bottom layer · v1.1.0)<br />
       Structured agent workspaces with numbered stages, plain-English contracts, script-backed checks, guardrails, and a session journal. Works natively in Claude Code, Codex, Antigravity, and Grok Build. <a href="https://getwerk.dev">getwerk.dev</a>
     </td>
   </tr>
   <tr>
     <td width="64" align="center">
-      <img src="./assets/fahrwerk.svg" alt="Fahrwerk logo" width="40" height="40" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/fahrwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/fahrwerk.svg">
+        <img src="./assets/fahrwerk.svg" alt="Fahrwerk logo" width="40" height="40">
+      </picture>
     </td>
     <td>
       <strong>Fahrwerk</strong> (middle layer · in development)<br />
@@ -29,11 +39,56 @@ Structured tools for building software with AI coding agents. Three layers, one 
   </tr>
   <tr>
     <td width="64" align="center">
-      <img src="./assets/triebwerk.svg" alt="Triebwerk logo" width="40" height="40" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/triebwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/triebwerk.svg">
+        <img src="./assets/triebwerk.svg" alt="Triebwerk logo" width="40" height="40">
+      </picture>
     </td>
     <td>
       <strong>Triebwerk</strong> (top layer · planned)<br />
       Multi-repository delivery orchestration built above Werk and Fahrwerk to coordinate agent work across projects.
+    </td>
+  </tr>
+</table>
+
+## Also in the family
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/rufwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/rufwerk-light.svg">
+        <img src="./assets/rufwerk-light.svg" alt="Rufwerk logo" width="48" height="48">
+      </picture>
+      <br><strong>Rufwerk</strong>
+    </td>
+    <td align="center" width="220">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/feinwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/feinwerk-light.svg">
+        <img src="./assets/feinwerk-light.svg" alt="Feinwerk logo" width="48" height="48">
+      </picture>
+      <br><strong>Feinwerk</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/rennwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/rennwerk-light.svg">
+        <img src="./assets/rennwerk-light.svg" alt="Rennwerk logo" width="48" height="48">
+      </picture>
+      <br><strong>Rennwerk</strong>
+    </td>
+    <td align="center" width="220">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/groundwerk-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/groundwerk-light.svg">
+        <img src="./assets/groundwerk-light.svg" alt="Groundwerk logo" width="48" height="48">
+      </picture>
+      <br><strong>Groundwerk</strong>
     </td>
   </tr>
 </table>
